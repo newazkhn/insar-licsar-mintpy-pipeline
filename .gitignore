@@ -1,0 +1,16 @@
+*.h5
+*.tif
+*.grb
+*.grib
+*.tenv3
+*.zip
+*.csv
+*.json
+data/
+inputs/
+GNSS-UNR/
+ERA5/
+GEOC/
+IFG/
+__pycache__/
+world_countries.geojson
